@@ -5,7 +5,7 @@ describe('slugify', () => {
   it('converts text to slug', () => {
     expect(slugify('Hello World')).toBe('hello-world')
     expect(slugify('  Multi---space  ')).toBe('multi-space')
-    expect(slugify('Special @#$ Characters')).toBe('special--characters')
+    expect(slugify('Special @#$ Characters')).toBe('special-characters')
   })
 })
 

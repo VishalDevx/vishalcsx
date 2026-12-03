@@ -1,47 +1,135 @@
 {
   "name": "Vishal Singh",
   "title": "VishalCSx",
-  "domain": "vishal.dev",
-  "location": "Muzaffarnagar, IN",
+  "domain": "vishalcsx.dev",
+  "location": "Bijnor, IN",
   "email": "vishalcsx@gmail.com",
   "resumeUrl": "/cv/Vishal-Resume.pdf",
   "resumeFilename": "Vishal-Singh-Resume.pdf",
-  "bio": "Full-stack engineer focused on distributed systems, backend architecture, and production-grade platforms. I ship high-performance, multi-tenant applications that scale under real-world load.",
-  "heroDescription": "I design & build scalable systems and tackle complex backend challenges",
+  "bio": "I build APIs, queues, payment ledgers, multi-tenant SaaS and LLM pipelines (RAG, agents, tool-calling) with Node.js, TypeScript, PostgreSQL, Redis and Python, and I measure them: latency, throughput, test coverage, eval scores.",
+  "heroDescription": "I build backend systems and AI products that hold up in production.",
   "available": true,
-  "availabilityText": "Open to full-time & freelance",
-  "roles": ["Full-Stack Engineer", "Backend Architect", "Systems Builder", "Open Source Dev"],
-  "stats": [
-    { "label": "Projects", "value": "15+" },
-    { "label": "Years Exp.", "value": "2+" },
-    { "label": "Open Source", "value": "Active" }
+  "availabilityText": "Senior Software Engineer at Anti Bikli Ventures",
+  "roles": [
+    "Backend Engineer",
+    "AI Engineer",
+    "Full-Stack Engineer"
   ],
-  "coreStack": ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Prisma", "Redis", "React", "Docker"],
+  "stats": [
+    {
+      "label": "Projects",
+      "value": "15+"
+    },
+    {
+      "label": "Years Building",
+      "value": "2+"
+    },
+    {
+      "label": "Live Products",
+      "value": "3"
+    }
+  ],
+  "coreStack": [
+    "Node.js",
+    "TypeScript",
+    "PostgreSQL",
+    "Redis",
+    "Python",
+    "Docker",
+    "Next.js",
+    "LLM APIs"
+  ],
   "socialLinks": [
-    { "platform": "github", "label": "GitHub", "url": "https://github.com/VishalDevx", "icon": "BsGithub" },
-    { "platform": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/vishal-singh-779054260/", "icon": "BsLinkedin" },
-    { "platform": "twitter", "label": "X", "url": "https://www.x.com/VishalCsx", "icon": "BsTwitter" },
-    { "platform": "email", "label": "Email", "url": "mailto:vishalcsx@gmail.com", "icon": "SiGmail" }
+    {
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com/VishalDevx",
+      "icon": "BsGithub"
+    },
+    {
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vishal-singh-779054260/",
+      "icon": "BsLinkedin"
+    },
+    {
+      "platform": "twitter",
+      "label": "X",
+      "url": "https://x.com/vishalcsx",
+      "icon": "BsTwitter"
+    },
+    {
+      "platform": "email",
+      "label": "Email",
+      "url": "mailto:vishalcsx@gmail.com",
+      "icon": "SiGmail"
+    }
   ],
   "navLinks": [
-    { "label": "Work", "href": "/projects" },
-    { "label": "Skills", "href": "/skills" },
-    { "label": "About", "href": "/about" },
-    { "label": "Contact", "href": "/contact" }
+    {
+      "label": "Work",
+      "href": "/projects"
+    },
+    {
+      "label": "Skills",
+      "href": "/skills"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
   ],
   "seo": {
     "title": "VishalCSx",
-    "description": "Vishal Singh — Senior Backend / Full-Stack Engineer & System Architect.",
+    "description": "Vishal Singh — Backend & AI Engineer. APIs, distributed systems, multi-tenant SaaS and LLM-powered products.",
     "googleVerification": "google4aba8522528b17ba.html"
   },
   "heroStats": [
-    { "num": "3", "label": "Featured" },
-    { "num": "6+", "label": "Technologies" },
-    { "num": "∞", "label": "Ship mode" }
+    {
+      "num": "15+",
+      "label": "Projects"
+    },
+    {
+      "num": "3",
+      "label": "Live products"
+    },
+    {
+      "num": "1",
+      "label": "Internship"
+    }
   ],
   "blogStats": [
-    { "num": "0", "label": "Articles" },
-    { "num": "4", "label": "Topics" },
-    { "num": "0", "label": "Fluff" }
-  ]
+    {
+      "num": "9",
+      "label": "Articles"
+    },
+    {
+      "num": "4",
+      "label": "Topics"
+    },
+    {
+      "num": "0",
+      "label": "Fluff"
+    }
+  ],
+  "headline": "I build backend systems and AI products.",
+  "headlineHighlights": [
+    "backend systems",
+    "AI products"
+  ],
+  "tagline": "Backend & AI Engineer",
+  "story": [
+    "Joined [Anti Bikli Ventures](#experience), a startup in Dehradun, in Sep 2026. Before that: a backend internship at [Better Auth](https://www.better-auth.com) on authentication, then two years of freelancing.",
+    "Studying B.Tech in Computer Science at AKTU.",
+    "Built [Astra](/projects/astra), a terminal AI coding agent with 23 tools and failover across 5 LLM providers.",
+    "Shipped [RGD School](/projects/rgd-school), a multi-tenant school management SaaS running in production.",
+    "Made [CareerNorth](/projects/careernorth), an AI job-hunt toolkit that scores résumés and applies across 12 job platforms.",
+    "Built [RepoLens](/projects/repolens) to turn any GitHub repo into an AI-explained dependency graph.",
+    "Write about [rate limiting, circuit breakers and multi-tenancy](/blog)."
+  ],
+  "timezone": "Asia/Kolkata"
 }

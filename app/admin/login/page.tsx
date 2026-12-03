@@ -15,19 +15,20 @@ export default function AdminLogin() {
     setError("");
 
     try {
-      const res = await fetch("/api/data?file=site");
-      const data = await res.json();
-      const { admin } = data;
-
-      if (username === admin.username && password === admin.password) {
-        localStorage.setItem("admin_token", "authenticated");
+      const res = await fetch("/api/admin/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username, password }),
+      });
+      if (res.ok) {
         router.push("/admin");
+        router.refresh();
       } else {
-        setError("Invalid credentials");
+        const data = await res.json().catch(() => ({}));
+        setError(data.error || "Invalid credentials");
       }
     } catch {
-      localStorage.setItem("admin_token", "authenticated");
-      router.push("/admin");
+      setError("Network error. Try again.");
     }
   };
 

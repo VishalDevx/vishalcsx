@@ -1,0 +1,35 @@
+[
+  {
+    "company": "Anti Bikli Ventures Pvt. Ltd.",
+    "role": "Senior Software Engineer",
+    "location": "Dehradun, IN",
+    "type": "Startup",
+    "start": "2026-09-17",
+    "end": null,
+    "url": "",
+    "summary": "",
+    "highlights": []
+  },
+  {
+    "company": "",
+    "role": "Freelance Software Engineer",
+    "location": "",
+    "type": "Freelance",
+    "start": "2024-05-01",
+    "end": "2026-09-16",
+    "url": "",
+    "summary": "Independent work building backend and full-stack products for clients, between my internship and my current role.",
+    "highlights": []
+  },
+  {
+    "company": "Better Auth",
+    "role": "Backend Developer Intern",
+    "location": "Remote",
+    "type": "Internship",
+    "start": "2024-02-01",
+    "end": "2024-05-01",
+    "url": "https://www.better-auth.com",
+    "summary": "Worked on authentication features for Better Auth, the open-source authentication framework for TypeScript.",
+    "highlights": []
+  }
+]

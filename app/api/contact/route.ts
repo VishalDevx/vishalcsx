@@ -2,6 +2,15 @@ import { NextResponse } from 'next/server'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+}
+
 export async function POST(request: Request) {
   try {
     const body = await request.json()
@@ -38,10 +47,10 @@ export async function POST(request: Request) {
         subject: `Portfolio Contact: ${String(name).slice(0, 80)}`,
         html: `
           <h2>New Contact Form Submission</h2>
-          <p><strong>Name:</strong> ${name}</p>
-          <p><strong>Email:</strong> ${email}</p>
+          <p><strong>Name:</strong> ${escapeHtml(String(name).slice(0, 200))}</p>
+          <p><strong>Email:</strong> ${escapeHtml(String(email).slice(0, 320))}</p>
           <p><strong>Message:</strong></p>
-          <p>${message.replace(/\n/g, '<br/>')}</p>
+          <p>${escapeHtml(message.slice(0, 5000)).replace(/\n/g, '<br/>')}</p>
         `,
       }),
     })

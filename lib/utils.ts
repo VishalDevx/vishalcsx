@@ -11,7 +11,7 @@ export function slugify(text: string): string {
     .replace(/[^\w\s-]/g, '')
     .replace(/\s+/g, '-')
     .replace(/-+/g, '-')
-    .trim()
+    .replace(/^-+|-+$/g, '')
 }
 
 export function formatDate(date: string): string {
@@ -30,7 +30,7 @@ export function formatNumber(num: number): string {
 
 export function calculateReadingTime(content: string): number {
   const wordsPerMinute = 200
-  const words = content.split(/\s+/).length
+  const words = content.trim() ? content.trim().split(/\s+/).length : 0
   return Math.ceil(words / wordsPerMinute)
 }
 

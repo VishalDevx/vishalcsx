@@ -35,6 +35,7 @@ export interface Project {
   architectureDecisions?: ArchDecision[]
   metrics?: ProjectMetric[]
   timeline?: TimelineEvent[]
+  highlights?: string[]
   imageUrl?: string
   liveUrl?: string
   githubUrl?: string
@@ -119,10 +120,6 @@ export interface SiteConfig {
     linkedin: string
     twitter: string
     email: string
-  }
-  admin: {
-    username: string
-    password: string
   }
 }
 

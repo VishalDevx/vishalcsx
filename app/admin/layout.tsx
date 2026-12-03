@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import {
@@ -15,29 +15,18 @@ const SIDEBAR = [
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
-  const [authed, setAuthed] = useState(false);
-  const [loading, setLoading] = useState(true);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const router = useRouter();
   const pathname = usePathname();
 
-  useEffect(() => {
-    const token = localStorage.getItem("admin_token");
-    if (!token) {
-      router.replace("/admin/login");
-    } else {
-      setAuthed(true);
-    }
-    setLoading(false);
-  }, [router]);
-
-  const handleLogout = () => {
-    localStorage.removeItem("admin_token");
+  // Auth is enforced server-side by middleware.ts (httpOnly session cookie).
+  const handleLogout = async () => {
+    await fetch("/api/admin/logout", { method: "POST" }).catch(() => {});
     router.replace("/admin/login");
   };
 
-  if (loading) return <div className="flex min-h-screen items-center justify-center bg-[var(--bg-primary)]"><div className="h-6 w-6 animate-spin rounded-full border-2 border-[var(--accent)] border-t-transparent" /></div>;
-  if (!authed) return null;
+  if (pathname === "/admin/login") return <>{children}</>;
+
 
   return (
     <div className="flex min-h-screen bg-[var(--bg-primary)]">

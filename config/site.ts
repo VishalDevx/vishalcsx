@@ -1,67 +1,16 @@
-import type { SiteConfig, NavItem, Profile } from '@/types'
+import type { SiteConfig } from '@/types'
 
 export const siteConfig: SiteConfig = {
   name: 'Vishal Singh',
-  title: 'VishalCSx — Senior Full Stack & Backend Engineer',
+  title: 'Vishal Singh — Senior Software Engineer',
   description:
-    'Senior Full Stack & Backend Engineer building scalable products, systems, and developer experiences. OSS contributor, system design enthusiast.',
+    'Senior Software Engineer building backend systems and AI products: APIs, queues, multi-tenant SaaS and LLM pipelines with Node.js, TypeScript, PostgreSQL, Redis and Python.',
   url: 'https://vishalcsx.dev',
-  ogImage: '/og/default.png',
+  ogImage: '/opengraph-image',
   links: {
     github: 'https://github.com/VishalDevx',
     linkedin: 'https://www.linkedin.com/in/vishal-singh-779054260/',
     twitter: 'https://x.com/vishalcsx',
     email: 'vishalcsx@gmail.com',
   },
-  admin: {
-    username: 'admin',
-    password: 'admin123',
-  },
 }
-
-export const profile: Profile = {
-  name: 'Vishal Singh',
-  title: 'Senior Full Stack & Backend Engineer',
-  email: 'vishalcsx@gmail.com',
-  location: 'Muzaffarnagar, IN',
-  bio: 'Building scalable products, systems, and developer experiences.',
-  avatar: 'https://avatars.githubusercontent.com/u/VishalDevx',
-  resume: '/cv/Vishal-Resume.pdf',
-  roles: [
-    'Full-Stack Engineer',
-    'Backend Architect',
-    'Systems Builder',
-    'Open Source Dev',
-  ],
-  coreStack: [
-    'Next.js',
-    'TypeScript',
-    'Node.js',
-    'PostgreSQL',
-    'Prisma',
-    'Redis',
-    'React',
-    'Docker',
-  ],
-  social: {
-    github: 'https://github.com/VishalDevx',
-    linkedin: 'https://www.linkedin.com/in/vishal-singh-779054260/',
-    twitter: 'https://x.com/vishalcsx',
-    email: 'vishalcsx@gmail.com',
-  },
-  stats: {
-    projects: 12,
-    ossContributions: 45,
-    technologies: 25,
-    systems: 8,
-    experience: 3,
-  },
-}
-
-export const navItems: NavItem[] = [
-  { label: 'Home', href: '/', shortcut: 'G H', icon: 'Home' },
-  { label: 'Projects', href: '/projects', shortcut: 'G P', icon: 'FolderKanban' },
-  { label: 'Skills', href: '/skills', shortcut: 'G K', icon: 'Cpu' },
-  { label: 'About', href: '/about', shortcut: 'G A', icon: 'User' },
-  { label: 'Contact', href: '/contact', shortcut: 'G C', icon: 'Mail' },
-]

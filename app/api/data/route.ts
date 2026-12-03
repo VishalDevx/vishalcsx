@@ -1,18 +1,19 @@
-import { NextResponse } from "next/server";
-import { readDataFile } from "@/lib/data";
+import { NextResponse } from 'next/server'
+import { readDataFile } from '@/lib/data'
+
+// Only these public content files may be read. Never accept arbitrary paths.
+const PUBLIC_FILES = new Set(['profile', 'projects', 'skills', 'blogs', 'about', 'experience', 'site'])
 
 export async function GET(request: Request) {
-  const { searchParams } = new URL(request.url);
-  const file = searchParams.get("file");
+  const file = new URL(request.url).searchParams.get('file')
 
-  if (!file) {
-    return NextResponse.json({ error: "Missing file parameter" }, { status: 400 });
+  if (!file || !PUBLIC_FILES.has(file)) {
+    return NextResponse.json({ error: 'Unknown file' }, { status: 404 })
   }
 
   try {
-    const data = readDataFile(`${file}.json`);
-    return NextResponse.json(data);
+    return NextResponse.json(readDataFile(`${file}.json`))
   } catch {
-    return NextResponse.json({ error: "File not found" }, { status: 404 });
+    return NextResponse.json({ error: 'File not found' }, { status: 404 })
   }
 }

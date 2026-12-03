@@ -1,14 +1,37 @@
 {
-  "admin": {
-    "username": "admin",
-    "password": "admin123"
-  },
   "theme": {
     "defaultTheme": "system",
     "enableSystem": true
   },
-  "blogCategories": ["All", "Backend", "Full-Stack", "Frontend", "AI/ML"],
-  "projectCategories": ["All", "Full-Stack", "Backend", "Frontend"],
-  "skillCategories": ["All", "Full-Stack", "Backend", "Frontend", "Database", "Infra", "AI/ML"],
-  "activityFilters": ["All", "Building", "Learning", "Designing", "Studying", "Open Source", "Exploring"]
+  "blogCategories": [
+    "All",
+    "Backend",
+    "Full-Stack",
+    "Frontend",
+    "AI/ML"
+  ],
+  "projectCategories": [
+    "All",
+    "Full-Stack",
+    "Backend",
+    "Frontend"
+  ],
+  "skillCategories": [
+    "All",
+    "Full-Stack",
+    "Backend",
+    "Frontend",
+    "Database",
+    "Infra",
+    "AI/ML"
+  ],
+  "activityFilters": [
+    "All",
+    "Building",
+    "Learning",
+    "Designing",
+    "Studying",
+    "Open Source",
+    "Exploring"
+  ]
 }

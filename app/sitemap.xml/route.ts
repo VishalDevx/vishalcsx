@@ -10,10 +10,7 @@ export async function GET() {
     { loc: '/', priority: '1.0', changefreq: 'weekly' },
     { loc: '/projects', priority: '0.9', changefreq: 'weekly' },
     { loc: '/blog', priority: '0.8', changefreq: 'weekly' },
-    { loc: '/system-design', priority: '0.7', changefreq: 'monthly' },
-    { loc: '/open-source', priority: '0.7', changefreq: 'monthly' },
-    { loc: '/skills', priority: '0.6', changefreq: 'monthly' },
-    { loc: '/activity', priority: '0.5', changefreq: 'weekly' },
+    { loc: '/about', priority: '0.7', changefreq: 'monthly' },
     { loc: '/contact', priority: '0.5', changefreq: 'monthly' },
     ...projects.map((p) => ({
       loc: `/projects/${p.slug}`,

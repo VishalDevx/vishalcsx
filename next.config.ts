@@ -2,14 +2,8 @@ import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
   images: {
-    domains: ['api.microlink.io', 'avatars.githubusercontent.com'],
-    remotePatterns: [
-      { protocol: 'https', hostname: 'avatars.githubusercontent.com' },
-      { protocol: 'https', hostname: 'skillicons.dev' },
-      { protocol: 'https', hostname: 'ghchart.rshah.org', pathname: '/**' },
-      { protocol: 'https', hostname: 'images.unsplash.com' },
-      { protocol: 'https', hostname: 'opengraph.githubassets.com' },
-    ],
+    // Profile photo is served straight from GitHub.
+    remotePatterns: [{ protocol: 'https', hostname: 'avatars.githubusercontent.com' }],
   },
   experimental: {
     scrollRestoration: true,
@@ -33,6 +27,12 @@ const nextConfig: NextConfig = {
   ],
   redirects: async () => [
     { source: '/resume', destination: '/cv/Vishal-Resume.pdf', permanent: true },
+    // Pages removed in the redesign — send old links somewhere useful.
+    { source: '/contact-me', destination: '/contact', permanent: true },
+    { source: '/blogs', destination: '/blog', permanent: true },
+    { source: '/skills', destination: '/about#skills', permanent: false },
+    { source: '/open-source', destination: '/projects', permanent: false },
+    { source: '/:page(engineering-lab|system-design|system|activity)', destination: '/', permanent: false },
   ],
 }
 

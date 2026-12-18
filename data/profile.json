@@ -11,9 +11,9 @@
   "available": true,
   "availabilityText": "Senior Software Engineer at Anti Bikli Ventures",
   "roles": [
-    "Backend Engineer",
-    "AI Engineer",
-    "Full-Stack Engineer"
+    "Senior Backend Engineer",
+    "Software Engineer",
+    "AI Engineer"
   ],
   "stats": [
     {
@@ -85,7 +85,7 @@
   ],
   "seo": {
     "title": "VishalCSx",
-    "description": "Vishal Singh — Backend & AI Engineer. APIs, distributed systems, multi-tenant SaaS and LLM-powered products.",
+    "description": "Vishal Singh — Senior Software Engineer (Backend & AI). APIs, distributed systems, multi-tenant SaaS, payments and LLM-powered products with Node.js, TypeScript, PostgreSQL and Redis.",
     "googleVerification": "google4aba8522528b17ba.html"
   },
   "heroStats": [
@@ -116,20 +116,20 @@
       "label": "Fluff"
     }
   ],
-  "headline": "I build backend systems and AI products.",
+  "headline": "I build backend systems and AI products that hold up in production.",
   "headlineHighlights": [
     "backend systems",
-    "AI products"
+    "hold up in production"
   ],
-  "tagline": "Backend & AI Engineer",
+  "tagline": "Senior Software Engineer · Backend & AI",
   "story": [
     "Joined [Anti Bikli Ventures](#experience), a startup in Dehradun, in Sep 2026. Before that: a backend internship at [Better Auth](https://www.better-auth.com) on authentication, then two years of freelancing.",
-    "Studying B.Tech in Computer Science at AKTU.",
     "Built [Astra](/projects/astra), a terminal AI coding agent with 23 tools and failover across 5 LLM providers.",
     "Shipped [RGD School](/projects/rgd-school), a multi-tenant school management SaaS running in production.",
     "Made [CareerNorth](/projects/careernorth), an AI job-hunt toolkit that scores résumés and applies across 12 job platforms.",
     "Built [RepoLens](/projects/repolens) to turn any GitHub repo into an AI-explained dependency graph.",
-    "Write about [rate limiting, circuit breakers and multi-tenancy](/blog)."
+    "Write about [rate limiting, circuit breakers and multi-tenancy](/blog).",
+    "Studying B.Tech in Computer Science at AKTU."
   ],
   "timezone": "Asia/Kolkata"
 }

@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { FileText, Mail } from 'lucide-react'
 import { getProjects, splitTitle } from '@/lib/projects'
 import { getBlogPosts } from '@/lib/blog'
 import { getExperience } from '@/lib/experience'
@@ -84,7 +85,33 @@ export default async function HomePage() {
           {profile.bio}
         </p>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-3" style={{ '--i': 4 } as React.CSSProperties}>
+        {/* Primary actions: a hiring manager should reach the résumé in one click. */}
+        <div className="mt-7 flex flex-wrap items-center gap-3" style={{ '--i': 4 } as React.CSSProperties}>
+          <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+            <FileText size={16} aria-hidden />
+            View résumé
+          </a>
+          <Link href="/contact" className="btn-secondary">
+            <Mail size={16} aria-hidden />
+            Get in touch
+          </Link>
+          {profile.available && (
+            <span className="inline-flex items-center gap-2 text-sm text-[var(--text-secondary)]">
+              <span aria-hidden className="h-2 w-2 rounded-full bg-[var(--success)]" />
+              Open to senior backend roles
+            </span>
+          )}
+        </div>
+
+        {profile.coreStack.length > 0 && (
+          <ul aria-label="Core stack" className="mt-6 flex flex-wrap gap-1.5" style={{ '--i': 4 } as React.CSSProperties}>
+            {profile.coreStack.map((tech) => (
+              <li key={tech} className="tag">{tech}</li>
+            ))}
+          </ul>
+        )}
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-x-6 gap-y-3" style={{ '--i': 5 } as React.CSSProperties}>
           {/* -ml-2 cancels the icon buttons' padding so the first glyph sits on the text edge. */}
           <SocialLinks links={profile.socialLinks} className="-ml-2" />
           <p className="flex items-center gap-2 text-sm text-[var(--text-muted)]">
@@ -97,7 +124,7 @@ export default async function HomePage() {
         {profile.story && profile.story.length > 0 && (
           <ul
             className="mt-10 list-disc space-y-3 pl-5 text-[15px] leading-7 text-[var(--text-primary)] marker:text-[var(--text-muted)]"
-            style={{ '--i': 5 } as React.CSSProperties}
+            style={{ '--i': 6 } as React.CSSProperties}
           >
             {profile.story.map((item) => (
               <li key={item} className="pl-1">

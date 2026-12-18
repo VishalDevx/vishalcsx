@@ -11,19 +11,20 @@
   --card-bg: #ffffff;
   --card-hover: #fafafa;
   --text-primary: #111114;
-  --text-secondary: #4b4b55;
-  --text-muted: #80808b;
+  --text-secondary: #3f3f48;
+  --text-muted: #65656f;
   --accent: #4a5dfc;
   --accent-text: #3b4ef0;
   --accent-bg: rgba(74, 93, 252, 0.08);
-  --border-color: #e6e6ea;
+  --border-color: #dcdce2;
   --border-subtle: #efeff2;
-  --border-hover: #cfcfd6;
+  --border-hover: #b9b9c2;
   --btn-bg: #111114;
   --btn-text: #ffffff;
   --btn-hover: #2a2a31;
   --selection: rgba(74, 93, 252, 0.18);
   --success: #16a34a;
+  --accent-contrast: #ffffff;
   color-scheme: light;
 }
 
@@ -33,20 +34,21 @@
   --bg-tertiary: #1b1b1f;
   --card-bg: #111114;
   --card-hover: #17171b;
-  --text-primary: #ededf0;
-  --text-secondary: #a4a4ae;
-  --text-muted: #6e6e78;
+  --text-primary: #f2f2f5;
+  --text-secondary: #b8b8c2;
+  --text-muted: #90909b;
   --accent: #8090ff;
   --accent-text: #93a1ff;
   --accent-bg: rgba(128, 144, 255, 0.1);
-  --border-color: #232328;
+  --border-color: #2b2b31;
   --border-subtle: #1b1b1f;
-  --border-hover: #34343b;
+  --border-hover: #45454e;
   --btn-bg: #ededf0;
   --btn-text: #0b0b0d;
   --btn-hover: #ffffff;
   --selection: rgba(128, 144, 255, 0.25);
   --success: #22c55e;
+  --accent-contrast: #0b0b0d;
   color-scheme: dark;
 }
 

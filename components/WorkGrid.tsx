@@ -144,7 +144,7 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       onClick={onClick}
       className={`rounded-full border px-2.5 py-0.5 text-xs transition-colors ${
         on
-          ? 'border-[var(--accent)] bg-[var(--accent)] text-white'
+          ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-contrast)]'
           : 'border-[var(--border-color)] text-[var(--text-secondary)] hover:border-[var(--border-hover)] hover:text-[var(--text-primary)]'
       }`}
     >

@@ -36,7 +36,7 @@ export function Navbar() {
         <Link href="/" aria-label="Vishal Singh, home" className="mb-8 flex items-center gap-2.5 px-3">
           <span
             aria-hidden
-            className="grid h-7 w-7 place-items-center rounded-lg bg-[var(--accent)] text-[11px] font-bold tracking-tight text-white shadow-[inset_0_-2px_0_rgba(0,0,0,0.15)]"
+            className="grid h-7 w-7 place-items-center rounded-lg bg-[var(--accent)] text-[11px] font-bold tracking-tight text-[var(--accent-contrast)] shadow-[inset_0_-2px_0_rgba(0,0,0,0.15)]"
           >
             VS
           </span>
